@@ -17,13 +17,13 @@ def preprocess_disease_data() -> None:
     # Drop duplicates
     df = df.drop_duplicates()
     # Drop rows with missing values in the 'disease' column
-    if 'disease' in df.columns :
-        df = df.dropna(subset=['disease'])
+    if 'diseases' in df.columns :
+        df = df.dropna(subset=['diseases'])
     #Fill missing values in the 'symptoms' column with 0
-    symptoms_cols = [col for col in df.columns if col != 'disease']
+    symptoms_cols = [col for col in df.columns if col != 'diseases']
     df[symptoms_cols] = df[symptoms_cols].fillna(0)
     #Normalize labels in the 'disease' column
-    df['disease'] = df['disease'].str.strip().str.lower()
+    df['diseases'] = df['diseases'].str.strip().str.lower()
     #Normalize labels in the symptoms columns between 0 and 1
     for col in symptoms_cols:
         df[col] = df[col].apply(lambda x: 1 if x == 1 else 0)
