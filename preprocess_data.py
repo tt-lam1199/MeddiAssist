@@ -9,8 +9,8 @@ def clean_column_names(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 def preprocess_disease_data() -> None:
-    # Implement your data cleaning logic here
-    # For example, you might want to drop duplicates, handle missing values, etc.
+    # Implement data cleaning logic here
+    # For example, drop duplicates, handle missing values, etc.
     df = pd.read_csv(RAW_PATH)
     df = clean_column_names(df)
 

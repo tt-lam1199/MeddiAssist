@@ -6,9 +6,9 @@ from sklearn.metrics import classification_report, accuracy_score, top_k_accurac
 from sklearn.preprocessing import LabelEncoder
 
 DATA_PATH = 'data/processed/clean_disease_symptom.csv'
-MODEL_PATH = 'models/disease_model.pkl'
-COLUMNS_PATH = 'models/symptom_columns.pkl'
-LABEL_ENCODER_PATH = 'models/label_encoder.pkl'
+MODEL_PATH = 'models/disease_model.joblib'
+COLUMNS_PATH = 'models/symptom_columns.joblib'
+LABEL_ENCODER_PATH = 'models/label_encoder.joblib'
 
 def train_model() -> None:
     df = pd.read_csv(DATA_PATH)

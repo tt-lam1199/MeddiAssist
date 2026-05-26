@@ -10,5 +10,6 @@ wheels/
 .venv
 
 #data files
+data/*
 data/raw/disease_symptom/*.csv
 data/processed/*.csv
